@@ -38,15 +38,15 @@ The Marketplace is the new home of HACS, and it's built into Home Assistant.
 
 1. Go to **Settings > Marketplace** and click **Add from link**. On a phone, it's just a link icon. If you've never opened the Marketplace before, you'll need to accept a warning first.
 2. Paste `https://github.com/ismh86/aqua-themes-for-home-assistant` and click **Add**. It'll ask you to connect to GitHub if you haven't already.
-3. Find Aqua Themes in the list and click **Install**.
+3. Search for Aqua Themes, open it and click **Install**.
 
 ### By Hand
 
-Copy [`themes/aqua-themes.yaml`](themes/aqua-themes.yaml) into the `themes` folder next to your `configuration.yaml`. If there isn't one yet, create it.
+Copy [`themes/aqua-themes.yaml`](themes/aqua-themes.yaml) into the `themes` folder next to your `configuration.yaml`. If there isn't one yet, create it. Then go to **Settings > Tools > Actions** and run `frontend.reload_themes`.
 
 ### Turn One On
 
-Go to **Settings > Tools > Actions** and run `frontend.reload_themes`. Then click your name at the bottom of the sidebar and pick a theme. Their names all start with "Aqua:".
+Click your name at the bottom of the sidebar and pick a theme. Their names all start with "Aqua:".
 
 ## Good to Know
 
